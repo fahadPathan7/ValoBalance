@@ -9,3 +9,4 @@ infra/terraform/*.tfstate*
 infra/terraform/terraform.tfvars
 hf-space/dist/
 hf-space/static-dist/
+data/spot_nordpool.csv
